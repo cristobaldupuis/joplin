@@ -120,7 +120,8 @@
             "CFBundleTypeRole": "Editor",
             "CFBundleURLName": "org.joplinapp.x-callback-url"
           }
-        ]
+        ],
+        "NSMicrophoneUsageDescription": "Joplin needs access to the microphone so that plugins can record audio."
       }
     },
     "linux": {
